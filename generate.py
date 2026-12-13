@@ -379,7 +379,7 @@ def main():
     stats = [("REPOSITORIES", str(len(repos))), ("STARS", str(stars)), ("CONTRIBUTIONS", str(total)), ("FOLLOWERS", str(followers))]
     cnt = {}
     for r in repos:
-        if r["lang"]: cnt[r["lang"]] = cnt.get(r["lang"], 0) + 1
+        if r["lang"] and r["name"] != USER: cnt[r["lang"]] = cnt.get(r["lang"], 0) + 1
     tot = sum(cnt.values()) or 1
     langs = sorted(((k, v, round(v * 100 / tot)) for k, v in cnt.items()), key=lambda x: -x[1])
     trace, streak, active = card_trace(days, total)
