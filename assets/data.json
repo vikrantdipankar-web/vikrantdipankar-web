@@ -1,0 +1,91 @@
+{
+ "repos": [
+  {
+   "name": "vikrantdipankar-web",
+   "lang": null,
+   "desc": "",
+   "stars": 0,
+   "pushed": "2026-12-12"
+  },
+  {
+   "name": "stockroom-kovai-build-mart",
+   "lang": "TypeScript",
+   "desc": "",
+   "stars": 0,
+   "pushed": "2026-12-10"
+  },
+  {
+   "name": "Syntecxhub_User_Authentication_System",
+   "lang": "JavaScript",
+   "desc": "User authentication API with signup, login, bcrypt password hashing and JWT-protected routes (Node.js, Express, MongoDB)",
+   "stars": 0,
+   "pushed": "2026-12-10"
+  },
+  {
+   "name": "Syntecxhub_Product_CRUD_API",
+   "lang": "JavaScript",
+   "desc": "RESTful Product CRUD API with filtering, pagination and error handling (Node.js, Express, MongoDB)",
+   "stars": 0,
+   "pushed": "2026-12-01"
+  },
+  {
+   "name": "taskflow",
+   "lang": "Python",
+   "desc": "",
+   "stars": 0,
+   "pushed": "2026-08-10"
+  },
+  {
+   "name": "RouteAI",
+   "lang": "Python",
+   "desc": "",
+   "stars": 0,
+   "pushed": "2026-07-22"
+  },
+  {
+   "name": "JD-MATCHER",
+   "lang": "Python",
+   "desc": "\"AI-powered tool that analyzes job description fit and generates tailored resume bullet points using LLM reasoning.\"",
+   "stars": 0,
+   "pushed": "2026-07-17"
+  }
+ ],
+ "langs": [
+  [
+   "Python",
+   3,
+   50
+  ],
+  [
+   "JavaScript",
+   2,
+   33
+  ],
+  [
+   "TypeScript",
+   1,
+   17
+  ]
+ ],
+ "stats": [
+  [
+   "REPOSITORIES",
+   "7"
+  ],
+  [
+   "STARS",
+   "0"
+  ],
+  [
+   "CONTRIBUTIONS",
+   "27"
+  ],
+  [
+   "FOLLOWERS",
+   "0"
+  ]
+ ],
+ "streak": 1,
+ "active": 9,
+ "total": 27
+}
