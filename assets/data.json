@@ -2,10 +2,10 @@
  "repos": [
   {
    "name": "vikrantdipankar-web",
-   "lang": null,
+   "lang": "Python",
    "desc": "",
    "stars": 0,
-   "pushed": "2026-12-12"
+   "pushed": "2026-12-13"
   },
   {
    "name": "stockroom-kovai-build-mart",
@@ -53,18 +53,18 @@
  "langs": [
   [
    "Python",
-   3,
-   50
+   4,
+   57
   ],
   [
    "JavaScript",
    2,
-   33
+   29
   ],
   [
    "TypeScript",
    1,
-   17
+   14
   ]
  ],
  "stats": [
@@ -78,14 +78,14 @@
   ],
   [
    "CONTRIBUTIONS",
-   "27"
+   "30"
   ],
   [
    "FOLLOWERS",
    "0"
   ]
  ],
- "streak": 1,
- "active": 9,
- "total": 27
+ "streak": 2,
+ "active": 10,
+ "total": 30
 }
