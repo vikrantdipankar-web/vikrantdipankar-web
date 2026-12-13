@@ -21,7 +21,7 @@ I build APIs that work, test them properly, and ship them live.
 
 ## Identity, with signal
 
-| | |
+| Signal | Detail  |
 |---|---|
 | **Role** | Backend / API engineering, fresher |
 | **Focus** | Python, FastAPI, SQLAlchemy, REST design, LLM integration |
