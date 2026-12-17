@@ -1,11 +1,18 @@
 {
  "repos": [
   {
+   "name": "Syntecxhub_Notes_App_Backend",
+   "lang": "JavaScript",
+   "desc": "Notes API with user-owned notes, populate, soft delete and JWT authentication (Node.js, Express, MongoDB)",
+   "stars": 0,
+   "pushed": "2026-12-17"
+  },
+  {
    "name": "vikrantdipankar-web",
    "lang": "Python",
    "desc": "",
    "stars": 0,
-   "pushed": "2026-12-16"
+   "pushed": "2026-12-17"
   },
   {
    "name": "stockroom-kovai-build-mart",
@@ -52,25 +59,25 @@
  ],
  "langs": [
   [
-   "Python",
+   "JavaScript",
    3,
-   50
+   43
   ],
   [
-   "JavaScript",
-   2,
-   33
+   "Python",
+   3,
+   43
   ],
   [
    "TypeScript",
    1,
-   17
+   14
   ]
  ],
  "stats": [
   [
    "REPOSITORIES",
-   "7"
+   "8"
   ],
   [
    "STARS",
@@ -78,14 +85,14 @@
   ],
   [
    "CONTRIBUTIONS",
-   "42"
+   "44"
   ],
   [
    "FOLLOWERS",
    "0"
   ]
  ],
- "streak": 1,
- "active": 12,
- "total": 42
+ "streak": 2,
+ "active": 13,
+ "total": 44
 }
