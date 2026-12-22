@@ -1,15 +1,15 @@
 {
  "repos": [
   {
-   "name": "stockroom-kovai-build-mart",
-   "lang": "TypeScript",
+   "name": "vikrantdipankar-web",
+   "lang": "Python",
    "desc": "",
    "stars": 0,
    "pushed": "2026-12-21"
   },
   {
-   "name": "vikrantdipankar-web",
-   "lang": "Python",
+   "name": "stockroom-kovai-build-mart",
+   "lang": "TypeScript",
    "desc": "",
    "stars": 0,
    "pushed": "2026-12-21"
@@ -92,7 +92,7 @@
    "0"
   ]
  ],
- "streak": 1,
+ "streak": 0,
  "active": 15,
  "total": 62
 }
